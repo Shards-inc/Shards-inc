@@ -2,10 +2,10 @@
 
 **Read-only**: no project is automatically forked, cloned, executed, merged or re-licensed.
 
-Last scan: 2026-11-22T15:47:53+00:00  
-Source repositories discovered: 1517  
+Last scan: 2026-11-29T16:38:03+00:00  
+Source repositories discovered: 1522  
 Current candidates requiring review: 667  
-Verified distinct fork parents under Shards-inc: 851
+Verified distinct fork parents under Shards-inc: 852
 
 ## Classification policy
 
@@ -18,14 +18,14 @@ Verified distinct fork parents under Shards-inc: 851
 
 ## Metadata classifications
 
-- no-recognised-spdx-in-repository-metadata: 663
-- non-allowlisted-spdx-requires-review: 4
+- no-recognised-spdx-in-repository-metadata: 662
+- non-allowlisted-spdx-requires-review: 5
 
 ## Standard GitHub licence-file endpoint evidence
 
-- not-yet-inspected: 561
-- standard-licence-endpoint-not-found: 8
-- standard-licence-evidence-found: 98
+- not-yet-inspected: 534
+- standard-licence-endpoint-not-found: 12
+- standard-licence-evidence-found: 121
 
 ## Curated high-priority review candidates
 
