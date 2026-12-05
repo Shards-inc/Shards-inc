@@ -1,31 +1,127 @@
 {
   "changes": [
     {
-      "compare_url": "https://github.com/ai-dynamo/dynamo/compare/d48216c0e2349a25b9185c107e826513490b8f8c...9df376240cec718f3ea733a64461df2dbf99ae83",
-      "new_head": "9df376240cec718f3ea733a64461df2dbf99ae83",
-      "old_head": "d48216c0e2349a25b9185c107e826513490b8f8c",
+      "compare_url": "https://github.com/ai-dynamo/dynamo/compare/9df376240cec718f3ea733a64461df2dbf99ae83...5cc0b0fc24c290a4b7fc1693aa98fb1a83e4d2c1",
+      "new_head": "5cc0b0fc24c290a4b7fc1693aa98fb1a83e4d2c1",
+      "old_head": "9df376240cec718f3ea733a64461df2dbf99ae83",
       "upstream": "ai-dynamo/dynamo"
     },
     {
-      "compare_url": "https://github.com/NVIDIA-NeMo/agent-hardener/compare/6650412a6823479619d7c2c17af453e3a92185ee...fc13b0696f9e244d619b3c4b6a93d499c56038c5",
-      "new_head": "fc13b0696f9e244d619b3c4b6a93d499c56038c5",
-      "old_head": "6650412a6823479619d7c2c17af453e3a92185ee",
+      "compare_url": "https://github.com/ai-dynamo/nixl/compare/aa6d5f29f2bda86b7971821d364bfaa26c478f29...40a06da295f43e2f6a8210cde933d0d67249a1b5",
+      "new_head": "40a06da295f43e2f6a8210cde933d0d67249a1b5",
+      "old_head": "aa6d5f29f2bda86b7971821d364bfaa26c478f29",
+      "upstream": "ai-dynamo/nixl"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA-NeMo/agent-hardener/compare/fc13b0696f9e244d619b3c4b6a93d499c56038c5...329551bc7acb765b1135cd567f5388ed51bfb64d",
+      "new_head": "329551bc7acb765b1135cd567f5388ed51bfb64d",
+      "old_head": "fc13b0696f9e244d619b3c4b6a93d499c56038c5",
       "upstream": "NVIDIA-NeMo/agent-hardener"
     },
     {
-      "compare_url": "https://github.com/NVIDIA/SkillSpector/compare/636e4293e81c1e49b6730e011e2cdbc1029bd93a...aadffa3c4284877924df1b63e559ec3e8318281c",
-      "new_head": "aadffa3c4284877924df1b63e559ec3e8318281c",
-      "old_head": "636e4293e81c1e49b6730e011e2cdbc1029bd93a",
+      "compare_url": "https://github.com/NVIDIA-NeMo/Curator/compare/5a781387ff6b9b4644da3e42168cee2240bc0a42...0d4f18b9740ca6410606c1c060ae7ddc2b6aafd1",
+      "new_head": "0d4f18b9740ca6410606c1c060ae7ddc2b6aafd1",
+      "old_head": "5a781387ff6b9b4644da3e42168cee2240bc0a42",
+      "upstream": "NVIDIA-NeMo/Curator"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA-NeMo/Evaluator/compare/e3bc321f2f42ff2cc0778f907eb192fb3943c2fc...d2efbc54d0600f3b99276ab9e55f5bff297539b0",
+      "new_head": "d2efbc54d0600f3b99276ab9e55f5bff297539b0",
+      "old_head": "e3bc321f2f42ff2cc0778f907eb192fb3943c2fc",
+      "upstream": "NVIDIA-NeMo/Evaluator"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA-NeMo/Guardrails/compare/5112cf1cae863e5a96a21766046b933c43a1c6d8...b3d01089745d7f836480c8909680a434419e6c34",
+      "new_head": "b3d01089745d7f836480c8909680a434419e6c34",
+      "old_head": "5112cf1cae863e5a96a21766046b933c43a1c6d8",
+      "upstream": "NVIDIA-NeMo/Guardrails"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA-NeMo/Nemotron/compare/4bdc0d7bcf304675232955208393273b2fdd0e76...bd3d02a948eb41970330c32539dc5d95f50ea642",
+      "new_head": "bd3d02a948eb41970330c32539dc5d95f50ea642",
+      "old_head": "4bdc0d7bcf304675232955208393273b2fdd0e76",
+      "upstream": "NVIDIA-NeMo/Nemotron"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/AI-Factory-Operations-Agent/compare/f741d0c2094bbf4de4aaf1ef97d044173d859eb4...36b292dd74a6840b6b2f378dd519fbdaae3f6b30",
+      "new_head": "36b292dd74a6840b6b2f378dd519fbdaae3f6b30",
+      "old_head": "f741d0c2094bbf4de4aaf1ef97d044173d859eb4",
+      "upstream": "NVIDIA/AI-Factory-Operations-Agent"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/garak/compare/223712893aea7338745c297e6fbf444a75d36d76...fba37d69117dd7d6c56ed75567e058c10a498f60",
+      "new_head": "fba37d69117dd7d6c56ed75567e058c10a498f60",
+      "old_head": "223712893aea7338745c297e6fbf444a75d36d76",
+      "upstream": "NVIDIA/garak"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/gpu-operator/compare/877c98604aa7e9d88bf5b805307172acdf73548e...62dec25cbffa2db8e1b321509f364c589a812a0b",
+      "new_head": "62dec25cbffa2db8e1b321509f364c589a812a0b",
+      "old_head": "877c98604aa7e9d88bf5b805307172acdf73548e",
+      "upstream": "NVIDIA/gpu-operator"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/NeMo-Agent-Toolkit/compare/99340052a102a097c311519083a1fbdf95a3daf3...37ed2616a8a526e30aeabadcd572a44f9e803bc5",
+      "new_head": "37ed2616a8a526e30aeabadcd572a44f9e803bc5",
+      "old_head": "99340052a102a097c311519083a1fbdf95a3daf3",
+      "upstream": "NVIDIA/NeMo-Agent-Toolkit"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/NeMo-Retriever/compare/65986798b6c153e33da229d4c19db7a51146198b...ab414cc07440ecb756ca58a7289710744ca867de",
+      "new_head": "ab414cc07440ecb756ca58a7289710744ca867de",
+      "old_head": "65986798b6c153e33da229d4c19db7a51146198b",
+      "upstream": "NVIDIA/NeMo-Retriever"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/NemoClaw/compare/9e197055938fde927ed5d57ba5e00f200d74b626...92ffd9d0600c8bb10da9908e6501a7bfe58288f1",
+      "new_head": "92ffd9d0600c8bb10da9908e6501a7bfe58288f1",
+      "old_head": "9e197055938fde927ed5d57ba5e00f200d74b626",
+      "upstream": "NVIDIA/NemoClaw"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/nvidia-container-toolkit/compare/8abf947869fd1f97019c267e9f02397c3ce4dc97...00348b56c9b18481a9225ad0ee2fd6303eac2b79",
+      "new_head": "00348b56c9b18481a9225ad0ee2fd6303eac2b79",
+      "old_head": "8abf947869fd1f97019c267e9f02397c3ce4dc97",
+      "upstream": "NVIDIA/nvidia-container-toolkit"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/OpenShell/compare/659b45f3bed896897de20a8b67289916a3d9fffc...bac974e944941f56fa0ab0fbfa39bac516c0c6b7",
+      "new_head": "bac974e944941f56fa0ab0fbfa39bac516c0c6b7",
+      "old_head": "659b45f3bed896897de20a8b67289916a3d9fffc",
+      "upstream": "NVIDIA/OpenShell"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/OpenShell-Research/compare/edb01c0c02c355266888d011fc0f6f47e9b2c993...a1f6a036e05954eb1273b2ee9fbc53f45d3629c5",
+      "new_head": "a1f6a036e05954eb1273b2ee9fbc53f45d3629c5",
+      "old_head": "edb01c0c02c355266888d011fc0f6f47e9b2c993",
+      "upstream": "NVIDIA/OpenShell-Research"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/Personal-AI-Router/compare/dfac16ad391b37531c2a8671bb53e69a01dff889...f2b0afbf3e78705155eac6242b88ab5c77c2718c",
+      "new_head": "f2b0afbf3e78705155eac6242b88ab5c77c2718c",
+      "old_head": "dfac16ad391b37531c2a8671bb53e69a01dff889",
+      "upstream": "NVIDIA/Personal-AI-Router"
+    },
+    {
+      "compare_url": "https://github.com/NVIDIA/SkillSpector/compare/aadffa3c4284877924df1b63e559ec3e8318281c...9af01233e8f77a83c230829787e243e56d5c24e7",
+      "new_head": "9af01233e8f77a83c230829787e243e56d5c24e7",
+      "old_head": "aadffa3c4284877924df1b63e559ec3e8318281c",
       "upstream": "NVIDIA/SkillSpector"
     },
     {
-      "compare_url": "https://github.com/NVIDIA/TensorRT-LLM/compare/90cb078b9d9cd0978e117f52a7c6bdb998e3e5e2...de9f286fb5f7577b644bb65579e6a601df1b3b11",
-      "new_head": "de9f286fb5f7577b644bb65579e6a601df1b3b11",
-      "old_head": "90cb078b9d9cd0978e117f52a7c6bdb998e3e5e2",
+      "compare_url": "https://github.com/NVIDIA/TensorRT-LLM/compare/de9f286fb5f7577b644bb65579e6a601df1b3b11...2bcdb919ea41ca57c8ea7107233c9b08b5f1c846",
+      "new_head": "2bcdb919ea41ca57c8ea7107233c9b08b5f1c846",
+      "old_head": "de9f286fb5f7577b644bb65579e6a601df1b3b11",
       "upstream": "NVIDIA/TensorRT-LLM"
+    },
+    {
+      "compare_url": "https://github.com/triton-inference-server/server/compare/5e29eea8ab58c2f1777d3bdd28ff20f0adec5d8f...51a9a9b250dfd45df5890d0571391fe54c3aac47",
+      "new_head": "51a9a9b250dfd45df5890d0571391fe54c3aac47",
+      "old_head": "5e29eea8ab58c2f1777d3bdd28ff20f0adec5d8f",
+      "upstream": "triton-inference-server/server"
     }
   ],
-  "generated_at": "2026-11-29T15:31:27+00:00",
+  "generated_at": "2026-12-05T15:34:08+00:00",
   "seeded": [],
   "unavailable_heads": []
 }
