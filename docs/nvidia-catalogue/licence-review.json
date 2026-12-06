@@ -4,7 +4,7 @@
       "description": "A Datacenter Scale Distributed Inference Serving Framework",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-12-05T16:40:32+00:00",
+        "checked_at": "2026-12-06T16:39:48+00:00",
         "detected_name": "Other",
         "detected_spdx": "NOASSERTION",
         "path": "LICENSE",
@@ -17,10 +17,10 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "P1",
-      "pushed_at": "2026-12-05T12:13:39Z",
+      "pushed_at": "2026-12-06T15:26:14Z",
       "shards_use": "Distributed inference scheduling architecture",
-      "stars": 8629,
-      "updated_at": "2026-12-05T15:14:48Z",
+      "stars": 8634,
+      "updated_at": "2026-12-06T15:24:00Z",
       "upstream": "ai-dynamo/dynamo",
       "url": "https://github.com/ai-dynamo/dynamo"
     },
@@ -28,7 +28,7 @@
       "description": "NVIDIA Inference Xfer Library (NIXL)",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-12-05T16:40:35+00:00",
+        "checked_at": "2026-12-06T16:39:51+00:00",
         "detected_name": "Other",
         "detected_spdx": "NOASSERTION",
         "path": "LICENSE",
@@ -41,10 +41,10 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "P1",
-      "pushed_at": "2026-12-05T15:41:52Z",
+      "pushed_at": "2026-12-06T16:05:39Z",
       "shards_use": "Inference data movement and memory transports",
-      "stars": 1398,
-      "updated_at": "2026-12-05T14:42:17Z",
+      "stars": 1401,
+      "updated_at": "2026-12-06T14:15:46Z",
       "upstream": "ai-dynamo/nixl",
       "url": "https://github.com/ai-dynamo/nixl"
     },
@@ -52,7 +52,7 @@
       "description": "Unified framework for robot learning with multi-physics/renderer support",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-12-05T16:40:38+00:00",
+        "checked_at": "2026-12-06T16:39:54+00:00",
         "detected_name": "Other",
         "detected_spdx": "NOASSERTION",
         "path": "LICENSE",
@@ -65,10 +65,10 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "P2",
-      "pushed_at": "2026-12-05T05:07:35Z",
+      "pushed_at": "2026-12-06T05:07:39Z",
       "shards_use": "Robot learning and simulation",
-      "stars": 8798,
-      "updated_at": "2026-12-05T11:37:18Z",
+      "stars": 8800,
+      "updated_at": "2026-12-06T10:36:16Z",
       "upstream": "isaac-sim/IsaacLab",
       "url": "https://github.com/isaac-sim/IsaacLab"
     },
@@ -91,8 +91,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-02-02T12:32:34Z",
       "shards_use": "",
-      "stars": 17614,
-      "updated_at": "2026-12-04T06:31:06Z",
+      "stars": 17617,
+      "updated_at": "2026-12-06T14:08:40Z",
       "upstream": "NVlabs/instant-ngp",
       "url": "https://github.com/NVlabs/instant-ngp"
     },
@@ -115,8 +115,8 @@
       "priority": "Unranked",
       "pushed_at": "2024-04-10T08:30:29Z",
       "shards_use": "",
-      "stars": 14410,
-      "updated_at": "2026-12-04T19:42:39Z",
+      "stars": 14409,
+      "updated_at": "2026-12-05T19:23:50Z",
       "upstream": "NVlabs/stylegan",
       "url": "https://github.com/NVlabs/stylegan"
     },
@@ -139,8 +139,8 @@
       "priority": "Unranked",
       "pushed_at": "2024-05-18T15:55:42Z",
       "shards_use": "",
-      "stars": 11181,
-      "updated_at": "2026-12-05T14:45:59Z",
+      "stars": 11184,
+      "updated_at": "2026-12-06T14:02:12Z",
       "upstream": "NVlabs/stylegan2",
       "url": "https://github.com/NVlabs/stylegan2"
     },
@@ -307,8 +307,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-11-16T17:45:37Z",
       "shards_use": "",
-      "stars": 4586,
-      "updated_at": "2026-12-05T08:43:01Z",
+      "stars": 4588,
+      "updated_at": "2026-12-06T10:14:12Z",
       "upstream": "isaac-sim/IsaacSim",
       "url": "https://github.com/isaac-sim/IsaacSim"
     },
@@ -547,8 +547,8 @@
       "priority": "Unranked",
       "pushed_at": "2025-12-19T00:46:24Z",
       "shards_use": "",
-      "stars": 3021,
-      "updated_at": "2026-12-04T10:55:58Z",
+      "stars": 3022,
+      "updated_at": "2026-12-05T18:41:08Z",
       "upstream": "NVlabs/FoundationStereo",
       "url": "https://github.com/NVlabs/FoundationStereo"
     },
@@ -604,7 +604,7 @@
       "description": "CUDA Core Compute Libraries",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-12-05T16:40:42+00:00",
+        "checked_at": "2026-12-06T16:39:58+00:00",
         "detected_name": "Other",
         "detected_spdx": "NOASSERTION",
         "path": "LICENSE",
@@ -617,7 +617,7 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "Unranked",
-      "pushed_at": "2026-12-05T15:48:14Z",
+      "pushed_at": "2026-12-06T08:06:47Z",
       "shards_use": "",
       "stars": 2600,
       "updated_at": "2026-12-04T12:08:31Z",
@@ -643,8 +643,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-12-05T09:59:55Z",
       "shards_use": "",
-      "stars": 2380,
-      "updated_at": "2026-12-04T13:15:09Z",
+      "stars": 2383,
+      "updated_at": "2026-12-06T14:27:50Z",
       "upstream": "NVIDIA-NeMo/labs-OO-Agents",
       "url": "https://github.com/NVIDIA-NeMo/labs-OO-Agents"
     },
@@ -667,8 +667,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-08-12T06:42:47Z",
       "shards_use": "",
-      "stars": 2302,
-      "updated_at": "2026-11-28T23:33:06Z",
+      "stars": 2303,
+      "updated_at": "2026-12-06T08:16:14Z",
       "upstream": "NVlabs/nvdiffrec",
       "url": "https://github.com/NVlabs/nvdiffrec"
     },
@@ -691,8 +691,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-11-23T09:48:16Z",
       "shards_use": "",
-      "stars": 2282,
-      "updated_at": "2026-12-05T03:25:44Z",
+      "stars": 2283,
+      "updated_at": "2026-12-05T16:53:30Z",
       "upstream": "NVIDIA/accelerated-computing-hub",
       "url": "https://github.com/NVIDIA/accelerated-computing-hub"
     },
@@ -745,6 +745,30 @@
       "url": "https://github.com/NVIDIA/cutile-python"
     },
     {
+      "description": "Official repository for \"AM-RADIO: Reduce All Domains Into One\"",
+      "evidence": {
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-11-16T05:01:06+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "f4400449769162e1ac91b492929594976315c6b7",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/RADIO/blob/main/LICENSE"
+      },
+      "fork_exists": false,
+      "metadata_license_name": "Other",
+      "metadata_spdx": "NOASSERTION",
+      "metadata_status": "no-recognised-spdx-in-repository-metadata",
+      "priority": "Unranked",
+      "pushed_at": "2026-10-06T11:11:36Z",
+      "shards_use": "",
+      "stars": 2015,
+      "updated_at": "2026-12-06T10:57:09Z",
+      "upstream": "NVlabs/RADIO",
+      "url": "https://github.com/NVlabs/RADIO"
+    },
+    {
       "description": "Elucidating the Design Space of Diffusion-Based Generative Models (EDM)",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
@@ -769,30 +793,6 @@
       "url": "https://github.com/NVlabs/edm"
     },
     {
-      "description": "Official repository for \"AM-RADIO: Reduce All Domains Into One\"",
-      "evidence": {
-        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-11-16T05:01:06+00:00",
-        "detected_name": "Other",
-        "detected_spdx": "NOASSERTION",
-        "path": "LICENSE",
-        "sha": "f4400449769162e1ac91b492929594976315c6b7",
-        "status": "standard-licence-evidence-found",
-        "url": "https://github.com/NVlabs/RADIO/blob/main/LICENSE"
-      },
-      "fork_exists": false,
-      "metadata_license_name": "Other",
-      "metadata_spdx": "NOASSERTION",
-      "metadata_status": "no-recognised-spdx-in-repository-metadata",
-      "priority": "Unranked",
-      "pushed_at": "2026-10-06T11:11:36Z",
-      "shards_use": "",
-      "stars": 2014,
-      "updated_at": "2026-12-02T07:22:22Z",
-      "upstream": "NVlabs/RADIO",
-      "url": "https://github.com/NVlabs/RADIO"
-    },
-    {
       "description": "Nvdiffrast - Modular Primitives for High-Performance Differentiable Rendering",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
@@ -811,8 +811,8 @@
       "priority": "Unranked",
       "pushed_at": "2025-12-08T13:25:14Z",
       "shards_use": "",
-      "stars": 1950,
-      "updated_at": "2026-12-04T08:04:44Z",
+      "stars": 1952,
+      "updated_at": "2026-12-06T07:15:54Z",
       "upstream": "NVlabs/nvdiffrast",
       "url": "https://github.com/NVlabs/nvdiffrast"
     },
@@ -859,8 +859,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-04-01T08:46:09Z",
       "shards_use": "",
-      "stars": 1902,
-      "updated_at": "2026-12-04T20:11:16Z",
+      "stars": 1903,
+      "updated_at": "2026-12-06T12:26:17Z",
       "upstream": "NVIDIA-AI-IOT/deepstream_python_apps",
       "url": "https://github.com/NVIDIA-AI-IOT/deepstream_python_apps"
     },
@@ -883,8 +883,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-10-26T16:06:13Z",
       "shards_use": "",
-      "stars": 1830,
-      "updated_at": "2026-12-05T13:18:16Z",
+      "stars": 1836,
+      "updated_at": "2026-12-06T15:58:51Z",
       "upstream": "NVlabs/motionbricks",
       "url": "https://github.com/NVlabs/motionbricks"
     },
@@ -961,6 +961,30 @@
       "url": "https://github.com/NVlabs/PWC-Net"
     },
     {
+      "description": "NVIDIA DLSS is a new and improved deep learning neural network that boosts frame rates and generates beautiful, sharp images for your games",
+      "evidence": {
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-11-21T15:41:17+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE.txt",
+        "sha": "80756566d773cdac55179c5ae16c4495df7f73b5",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA/DLSS/blob/main/LICENSE.txt"
+      },
+      "fork_exists": false,
+      "metadata_license_name": "Other",
+      "metadata_spdx": "NOASSERTION",
+      "metadata_status": "no-recognised-spdx-in-repository-metadata",
+      "priority": "Unranked",
+      "pushed_at": "2026-10-16T16:07:09Z",
+      "shards_use": "",
+      "stars": 1718,
+      "updated_at": "2026-12-05T20:01:00Z",
+      "upstream": "NVIDIA/DLSS",
+      "url": "https://github.com/NVIDIA/DLSS"
+    },
+    {
       "description": "InstantSplat: Sparse-view SfM-free Gaussian Splatting in Seconds",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
@@ -985,30 +1009,6 @@
       "url": "https://github.com/NVlabs/InstantSplat"
     },
     {
-      "description": "NVIDIA DLSS is a new and improved deep learning neural network that boosts frame rates and generates beautiful, sharp images for your games",
-      "evidence": {
-        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-11-21T15:41:17+00:00",
-        "detected_name": "Other",
-        "detected_spdx": "NOASSERTION",
-        "path": "LICENSE.txt",
-        "sha": "80756566d773cdac55179c5ae16c4495df7f73b5",
-        "status": "standard-licence-evidence-found",
-        "url": "https://github.com/NVIDIA/DLSS/blob/main/LICENSE.txt"
-      },
-      "fork_exists": false,
-      "metadata_license_name": "Other",
-      "metadata_spdx": "NOASSERTION",
-      "metadata_status": "no-recognised-spdx-in-repository-metadata",
-      "priority": "Unranked",
-      "pushed_at": "2026-10-16T16:07:09Z",
-      "shards_use": "",
-      "stars": 1717,
-      "updated_at": "2026-12-05T01:22:14Z",
-      "upstream": "NVIDIA/DLSS",
-      "url": "https://github.com/NVIDIA/DLSS"
-    },
-    {
       "description": "Sionna: An Open-Source Library for Research on Communication Systems",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
@@ -1027,8 +1027,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-12-02T16:09:47Z",
       "shards_use": "",
-      "stars": 1709,
-      "updated_at": "2026-12-04T17:55:04Z",
+      "stars": 1714,
+      "updated_at": "2026-12-06T15:19:07Z",
       "upstream": "NVlabs/sionna",
       "url": "https://github.com/NVlabs/sionna"
     },
@@ -1036,7 +1036,7 @@
       "description": "Kernel Design Agents (KDA) is a agent-centric workflow to write high-performance CUDA Kernels.",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-12-05T16:40:55+00:00",
+        "checked_at": "2026-12-06T16:40:01+00:00",
         "detected_name": "Other",
         "detected_spdx": "NOASSERTION",
         "path": "LICENSE",
@@ -1049,10 +1049,10 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "Unranked",
-      "pushed_at": "2026-12-03T06:25:07Z",
+      "pushed_at": "2026-12-06T11:38:49Z",
       "shards_use": "",
-      "stars": 1669,
-      "updated_at": "2026-12-04T17:29:36Z",
+      "stars": 1672,
+      "updated_at": "2026-12-06T07:54:41Z",
       "upstream": "NVlabs/kda",
       "url": "https://github.com/NVlabs/kda"
     },
@@ -1147,8 +1147,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-05-01T20:30:49Z",
       "shards_use": "",
-      "stars": 1434,
-      "updated_at": "2026-12-03T04:03:09Z",
+      "stars": 1436,
+      "updated_at": "2026-12-06T08:18:15Z",
       "upstream": "NVlabs/BundleSDF",
       "url": "https://github.com/NVlabs/BundleSDF"
     },
@@ -1281,8 +1281,8 @@
       "priority": "Unranked",
       "pushed_at": "2025-12-15T18:24:26Z",
       "shards_use": "",
-      "stars": 1228,
-      "updated_at": "2026-11-30T12:37:54Z",
+      "stars": 1229,
+      "updated_at": "2026-12-06T07:58:29Z",
       "upstream": "NVIDIA/audio-flamingo",
       "url": "https://github.com/NVIDIA/audio-flamingo"
     },
@@ -1353,8 +1353,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-12-01T13:39:14Z",
       "shards_use": "",
-      "stars": 1157,
-      "updated_at": "2026-12-04T06:31:04Z",
+      "stars": 1158,
+      "updated_at": "2026-12-06T16:11:47Z",
       "upstream": "NVIDIA-Omniverse/kit-app-template",
       "url": "https://github.com/NVIDIA-Omniverse/kit-app-template"
     },
@@ -1602,7 +1602,7 @@
       "description": "Helpful kernel tutorials, examples and SKILLs for tile-based GPU programming",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-12-05T16:41:08+00:00",
+        "checked_at": "2026-12-06T16:40:05+00:00",
         "detected_name": "Other",
         "detected_spdx": "NOASSERTION",
         "path": "LICENSE",
@@ -1615,7 +1615,7 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "Unranked",
-      "pushed_at": "2026-12-05T14:07:07Z",
+      "pushed_at": "2026-12-06T14:07:48Z",
       "shards_use": "",
       "stars": 853,
       "updated_at": "2026-12-03T21:59:39Z",
@@ -1713,8 +1713,8 @@
       "priority": "Unranked",
       "pushed_at": "2024-08-22T07:17:07Z",
       "shards_use": "",
-      "stars": 798,
-      "updated_at": "2026-11-27T11:05:29Z",
+      "stars": 799,
+      "updated_at": "2026-12-06T03:09:55Z",
       "upstream": "NVlabs/CF-3DGS",
       "url": "https://github.com/NVlabs/CF-3DGS"
     },
@@ -1871,8 +1871,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-03-13T21:53:31Z",
       "shards_use": "",
-      "stars": 703,
-      "updated_at": "2026-12-05T07:09:29Z",
+      "stars": 704,
+      "updated_at": "2026-12-06T14:52:23Z",
       "upstream": "NVlabs/GatedDeltaNet",
       "url": "https://github.com/NVlabs/GatedDeltaNet"
     },
@@ -1895,8 +1895,8 @@
       "priority": "Unranked",
       "pushed_at": "2019-04-29T16:40:10Z",
       "shards_use": "",
-      "stars": 694,
-      "updated_at": "2026-12-04T01:54:47Z",
+      "stars": 695,
+      "updated_at": "2026-12-06T14:01:44Z",
       "upstream": "NVIDIA/nvvl",
       "url": "https://github.com/NVIDIA/nvvl"
     },
@@ -1904,7 +1904,7 @@
       "description": "Our inference and training framework to run on the Cosmos Models",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-12-05T16:41:11+00:00",
+        "checked_at": "2026-12-06T16:40:08+00:00",
         "detected_name": "Other",
         "detected_spdx": "NOASSERTION",
         "path": "LICENSE",
@@ -1917,10 +1917,10 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "Unranked",
-      "pushed_at": "2026-12-05T13:24:35Z",
+      "pushed_at": "2026-12-06T07:56:38Z",
       "shards_use": "",
-      "stars": 684,
-      "updated_at": "2026-12-05T07:44:19Z",
+      "stars": 685,
+      "updated_at": "2026-12-06T03:19:02Z",
       "upstream": "NVIDIA/cosmos-framework",
       "url": "https://github.com/NVIDIA/cosmos-framework"
     },
@@ -1952,7 +1952,7 @@
       "description": "Isaac Lab - Arena is a robotics simulation framework that enhances NVIDIA Isaac Lab by providing a composable, scalable system for creating diverse simulation environments and evaluating robot learning policies. The framework enables developers to rapidly prototype and test robotic tasks with various robot embodiments, objects, and environments.",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-12-05T16:41:14+00:00",
+        "checked_at": "2026-12-06T16:40:11+00:00",
         "detected_name": "Other",
         "detected_spdx": "NOASSERTION",
         "path": "LICENSE.md",
@@ -1965,7 +1965,7 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "Unranked",
-      "pushed_at": "2026-12-05T06:22:56Z",
+      "pushed_at": "2026-12-06T01:16:28Z",
       "shards_use": "",
       "stars": 678,
       "updated_at": "2026-12-03T22:39:41Z",
@@ -2039,8 +2039,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-12-03T00:55:18Z",
       "shards_use": "",
-      "stars": 647,
-      "updated_at": "2026-12-03T03:14:23Z",
+      "stars": 650,
+      "updated_at": "2026-12-06T12:54:03Z",
       "upstream": "NVlabs/GRAIL",
       "url": "https://github.com/NVlabs/GRAIL"
     },
@@ -2197,8 +2197,8 @@
       "priority": "Unranked",
       "pushed_at": "2025-09-24T23:18:36Z",
       "shards_use": "",
-      "stars": 598,
-      "updated_at": "2026-12-05T12:18:25Z",
+      "stars": 599,
+      "updated_at": "2026-12-06T14:45:36Z",
       "upstream": "NVIDIA/Audio2Face-3D",
       "url": "https://github.com/NVIDIA/Audio2Face-3D"
     },
@@ -2221,8 +2221,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-11-02T21:19:18Z",
       "shards_use": "",
-      "stars": 573,
-      "updated_at": "2026-11-24T05:05:46Z",
+      "stars": 574,
+      "updated_at": "2026-12-06T03:21:29Z",
       "upstream": "NVIDIA/NVTX",
       "url": "https://github.com/NVIDIA/NVTX"
     },
@@ -2292,6 +2292,30 @@
       "updated_at": "2026-11-30T10:17:11Z",
       "upstream": "NVIDIA/flashdreams",
       "url": "https://github.com/NVIDIA/flashdreams"
+    },
+    {
+      "description": "An SDK (Software Development Kit) for building commercial-grade, AI-native, 3GPP, and O-RAN compliant 5G/6G gNB software on NVIDIA-accelerated computing platforms.",
+      "evidence": {
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-11-29T16:36:38+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "0179394191c900383cca395ab07e6595f700b1fb",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/LICENSE"
+      },
+      "fork_exists": false,
+      "metadata_license_name": "Other",
+      "metadata_spdx": "NOASSERTION",
+      "metadata_status": "no-recognised-spdx-in-repository-metadata",
+      "priority": "Unranked",
+      "pushed_at": "2026-11-24T22:13:05Z",
+      "shards_use": "",
+      "stars": 545,
+      "updated_at": "2026-12-06T16:34:50Z",
+      "upstream": "NVIDIA/aerial-cuda-accelerated-ran",
+      "url": "https://github.com/NVIDIA/aerial-cuda-accelerated-ran"
     },
     {
       "description": "The GL Vendor-Neutral Dispatch library",
@@ -2547,8 +2571,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-12-04T07:09:31Z",
       "shards_use": "",
-      "stars": 473,
-      "updated_at": "2026-12-05T07:31:05Z",
+      "stars": 479,
+      "updated_at": "2026-12-06T16:28:50Z",
       "upstream": "NVlabs/SpatialClaw",
       "url": "https://github.com/NVlabs/SpatialClaw"
     },
@@ -2575,30 +2599,6 @@
       "updated_at": "2026-11-27T01:37:05Z",
       "upstream": "NVlabs/UniversalDeepResearch",
       "url": "https://github.com/NVlabs/UniversalDeepResearch"
-    },
-    {
-      "description": "An SDK (Software Development Kit) for building commercial-grade, AI-native, 3GPP, and O-RAN compliant 5G/6G gNB software on NVIDIA-accelerated computing platforms.",
-      "evidence": {
-        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
-        "checked_at": "2026-11-29T16:36:38+00:00",
-        "detected_name": "Other",
-        "detected_spdx": "NOASSERTION",
-        "path": "LICENSE",
-        "sha": "0179394191c900383cca395ab07e6595f700b1fb",
-        "status": "standard-licence-evidence-found",
-        "url": "https://github.com/NVIDIA/aerial-cuda-accelerated-ran/blob/main/LICENSE"
-      },
-      "fork_exists": false,
-      "metadata_license_name": "Other",
-      "metadata_spdx": "NOASSERTION",
-      "metadata_status": "no-recognised-spdx-in-repository-metadata",
-      "priority": "Unranked",
-      "pushed_at": "2026-11-24T22:13:05Z",
-      "shards_use": "",
-      "stars": 470,
-      "updated_at": "2026-12-03T00:05:54Z",
-      "upstream": "NVIDIA/aerial-cuda-accelerated-ran",
-      "url": "https://github.com/NVIDIA/aerial-cuda-accelerated-ran"
     },
     {
       "description": "cuEquivariance is a math library that is a collective of low-level primitives and tensor ops to accelerate widely-used models, like DiffDock, MACE, Allegro and NEQUIP, based on equivariant neural networks. Also includes kernels for accelerated structure prediction.",
@@ -2663,7 +2663,7 @@
       "pushed_at": "2026-12-01T23:30:23Z",
       "shards_use": "",
       "stars": 427,
-      "updated_at": "2026-12-03T05:45:45Z",
+      "updated_at": "2026-12-06T15:42:53Z",
       "upstream": "NVIDIA/cuda-q-academic",
       "url": "https://github.com/NVIDIA/cuda-q-academic"
     },
@@ -2772,8 +2772,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-08-12T07:36:43Z",
       "shards_use": "",
-      "stars": 411,
-      "updated_at": "2026-11-19T22:41:44Z",
+      "stars": 412,
+      "updated_at": "2026-12-06T07:54:26Z",
       "upstream": "NVlabs/nvdiffrecmc",
       "url": "https://github.com/NVlabs/nvdiffrecmc"
     },
@@ -2959,8 +2959,8 @@
       "priority": "Unranked",
       "pushed_at": "2025-11-06T00:34:04Z",
       "shards_use": "",
-      "stars": 388,
-      "updated_at": "2026-12-03T08:06:08Z",
+      "stars": 389,
+      "updated_at": "2026-12-06T12:57:16Z",
       "upstream": "NVlabs/Minitron",
       "url": "https://github.com/NVlabs/Minitron"
     },
@@ -3079,8 +3079,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-12-04T06:07:17Z",
       "shards_use": "",
-      "stars": 371,
-      "updated_at": "2026-12-04T13:37:24Z",
+      "stars": 372,
+      "updated_at": "2026-12-05T20:56:52Z",
       "upstream": "NVIDIA/recsys-examples",
       "url": "https://github.com/NVIDIA/recsys-examples"
     },
@@ -3314,8 +3314,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-12-03T02:15:52Z",
       "shards_use": "",
-      "stars": 349,
-      "updated_at": "2026-12-05T10:00:30Z",
+      "stars": 350,
+      "updated_at": "2026-12-06T07:43:42Z",
       "upstream": "NVIDIA/DeepStream",
       "url": "https://github.com/NVIDIA/DeepStream"
     },
@@ -3344,6 +3344,25 @@
       "url": "https://github.com/NVlabs/CenterPose"
     },
     {
+      "description": "A service to convert audio to facial blendshapes for lipsyncing and facial performances. ",
+      "evidence": {
+        "caution": "404 does not establish the absence of a licence in other files or subdirectories",
+        "checked_at": "2026-12-05T16:42:14+00:00",
+        "status": "standard-licence-endpoint-not-found"
+      },
+      "fork_exists": false,
+      "metadata_license_name": "",
+      "metadata_spdx": "unknown",
+      "metadata_status": "no-recognised-spdx-in-repository-metadata",
+      "priority": "Unranked",
+      "pushed_at": "2026-03-11T20:16:07Z",
+      "shards_use": "",
+      "stars": 346,
+      "updated_at": "2026-12-06T13:23:32Z",
+      "upstream": "NVIDIA/Audio2Face-3D-Samples",
+      "url": "https://github.com/NVIDIA/Audio2Face-3D-Samples"
+    },
+    {
       "description": "A new adversarial purification method that uses the forward and reverse processes of diffusion models to remove adversarial perturbations.",
       "evidence": {
         "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
@@ -3366,25 +3385,6 @@
       "updated_at": "2026-10-30T06:41:26Z",
       "upstream": "NVlabs/DiffPure",
       "url": "https://github.com/NVlabs/DiffPure"
-    },
-    {
-      "description": "A service to convert audio to facial blendshapes for lipsyncing and facial performances. ",
-      "evidence": {
-        "caution": "404 does not establish the absence of a licence in other files or subdirectories",
-        "checked_at": "2026-12-05T16:42:14+00:00",
-        "status": "standard-licence-endpoint-not-found"
-      },
-      "fork_exists": false,
-      "metadata_license_name": "",
-      "metadata_spdx": "unknown",
-      "metadata_status": "no-recognised-spdx-in-repository-metadata",
-      "priority": "Unranked",
-      "pushed_at": "2026-03-11T20:16:07Z",
-      "shards_use": "",
-      "stars": 345,
-      "updated_at": "2026-12-04T21:23:14Z",
-      "upstream": "NVIDIA/Audio2Face-3D-Samples",
-      "url": "https://github.com/NVIDIA/Audio2Face-3D-Samples"
     },
     {
       "description": "NVIDIA ACE samples, workflows, and resources",
@@ -3576,7 +3576,9 @@
     {
       "description": "Deep Learning tools and applications for NVIDIA AGX platforms.",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "404 does not establish the absence of a licence in other files or subdirectories",
+        "checked_at": "2026-12-06T16:40:15+00:00",
+        "status": "standard-licence-endpoint-not-found"
       },
       "fork_exists": false,
       "metadata_license_name": "",
@@ -3593,7 +3595,14 @@
     {
       "description": "This code corresponds to simulation environments used as part of the DexMimicGen project.",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:18+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "6a0fb4becf89697748fa205b40d97cf3b2f4685f",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/dexmimicgen/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3610,7 +3619,14 @@
     {
       "description": "SystemC/C++ library of commonly-used hardware functions and components for HLS.",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:22+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "cdcb43a69b5297d1a94613917623f17fe9ca2b10",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/matchlib/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3627,7 +3643,14 @@
     {
       "description": "Neural RGB\u2192D Sensing: Per-pixel depth and its uncertainty estimation from a monocular RGB video",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:25+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE.md",
+        "sha": "c1c3390e6960692f4fc2dfa21a8298916db6eb22",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/neuralrgbd/blob/master/LICENSE.md"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3644,7 +3667,14 @@
     {
       "description": "",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:28+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE.txt",
+        "sha": "451d2406cb5fc0df70bbf31161b7184af0d7844b",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/metfaces-dataset/blob/master/LICENSE.txt"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3661,7 +3691,14 @@
     {
       "description": "Adaptive FNO transformer - official Pytorch implementation",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:32+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "62233f8eea8230ad3de83595f8bde82f98b27c6d",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/AFNO-transformer/blob/master/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3678,24 +3715,38 @@
     {
       "description": "Parrot is an array fusion GPU library built on NVIDIA's CCCL libaries (Thrust/CUB).",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:35+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "03c843c616a6a0b2d2c22d5b84db078e067e376f",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/parrot/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "Unranked",
-      "pushed_at": "2026-11-30T23:16:57Z",
+      "pushed_at": "2026-12-05T18:52:49Z",
       "shards_use": "",
-      "stars": 291,
-      "updated_at": "2026-11-27T18:56:11Z",
+      "stars": 293,
+      "updated_at": "2026-12-06T15:52:53Z",
       "upstream": "NVlabs/parrot",
       "url": "https://github.com/NVlabs/parrot"
     },
     {
       "description": "A C and Python library for physically accurate, real-time, sensor simulation and visualization using NVIDIA Omniverse RTX",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:39+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "ea47dbf2752726652361a61c0f8bc788f0825f92",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA-Omniverse/ovrtx/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3712,7 +3763,14 @@
     {
       "description": "OptiX + GL based implementations of ANARI",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:42+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "3723075f45fb71a1e632719f8f54ef8d96a9d31a",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA/VisRTX/blob/next_release/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3729,7 +3787,14 @@
     {
       "description": "",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:45+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "dcf4666250d82e7948afa107431bda8137cdf045",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/MinVIS/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3746,7 +3811,14 @@
     {
       "description": "SPLATNet: Sparse Lattice Networks for Point Cloud Processing (CVPR2018)",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:49+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE.md",
+        "sha": "c1c3390e6960692f4fc2dfa21a8298916db6eb22",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/splatnet/blob/master/LICENSE.md"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3763,7 +3835,9 @@
     {
       "description": "",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "404 does not establish the absence of a licence in other files or subdirectories",
+        "checked_at": "2026-12-06T16:40:52+00:00",
+        "status": "standard-licence-endpoint-not-found"
       },
       "fork_exists": false,
       "metadata_license_name": "",
@@ -3780,7 +3854,14 @@
     {
       "description": "NVAPI is NVIDIA's core software development kit that allows direct access to NVIDIA GPUs and drivers on supported platforms.",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:40:55+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "License.txt",
+        "sha": "34fa4289b1e2e1934b535f022d2b1ae51338791d",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA/nvapi/blob/main/License.txt"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3797,7 +3878,9 @@
     {
       "description": "NVIDIA Digital Biology examples for optimized inference and training at scale",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "404 does not establish the absence of a licence in other files or subdirectories",
+        "checked_at": "2026-12-06T16:40:59+00:00",
+        "status": "standard-licence-endpoint-not-found"
       },
       "fork_exists": false,
       "metadata_license_name": "",
@@ -3814,7 +3897,14 @@
     {
       "description": "ALCHEMI Toolkit-Ops is a collection of optimized batch kernels to accelerate computational chemistry and material science workflows.",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:02+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "0ca762dc8c957d21ab2d81ece4fd44210f2d2002",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA/nvalchemi-toolkit-ops/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3831,7 +3921,14 @@
     {
       "description": "[ICLR 2026] Official PyTorch Implementation of RLP: Reinforcement as a Pretraining Objective",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:05+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "63892eb17a18f9b5f3c6c4bc13a29f85217313f9",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/RLP/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3848,7 +3945,14 @@
     {
       "description": "Help shape the future of Project G-Assist",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:09+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "4082ac2f164e2ca780039c75dc1a045dae009e5a",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA/G-Assist/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3865,7 +3969,14 @@
     {
       "description": "CGBN:   CUDA Accelerated Multiple Precision Arithmetic (Big Num) using Cooperative Groups",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:12+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "3fec355783116d0b82c806b0dab58d2d3ba003b5",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/CGBN/blob/master/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3882,7 +3993,14 @@
     {
       "description": "Stochastic Tensor Optimization for Robot Motion - A GPU Robot Motion Toolkit",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:16+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "e611dd7883056a43e6a0e300ca58a34721758299",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/storm/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3891,15 +4009,17 @@
       "priority": "Unranked",
       "pushed_at": "2025-07-23T16:31:12Z",
       "shards_use": "",
-      "stars": 252,
-      "updated_at": "2026-11-25T06:12:37Z",
+      "stars": 253,
+      "updated_at": "2026-12-06T12:02:15Z",
       "upstream": "NVlabs/storm",
       "url": "https://github.com/NVlabs/storm"
     },
     {
       "description": "STEP: Spatio-Temporal Progressive Learning for Video Action Detection. CVPR'19 (Oral)",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "404 does not establish the absence of a licence in other files or subdirectories",
+        "checked_at": "2026-12-06T16:41:19+00:00",
+        "status": "standard-licence-endpoint-not-found"
       },
       "fork_exists": false,
       "metadata_license_name": "",
@@ -3916,7 +4036,14 @@
     {
       "description": "A tutorial introducing knowledge distillation as an optimization technique for deployment on NVIDIA Jetson",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:22+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE.md",
+        "sha": "89bdbd9920e9c0758ca0b316def2e26c8512d77b",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA-AI-IOT/jetson-intro-to-distillation/blob/master/LICENSE.md"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3933,7 +4060,14 @@
     {
       "description": "[NeurIPS'24] Large Spatial Model: End-to-end Unposed Images to Semantic 3D",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:26+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "f14e694e51038a7f4ff11c62e7d33bbf1174a6f0",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/LSM/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3942,15 +4076,22 @@
       "priority": "Unranked",
       "pushed_at": "2026-02-11T01:43:48Z",
       "shards_use": "",
-      "stars": 245,
-      "updated_at": "2026-12-02T17:15:51Z",
+      "stars": 246,
+      "updated_at": "2026-12-06T08:18:28Z",
       "upstream": "NVlabs/LSM",
       "url": "https://github.com/NVlabs/LSM"
     },
     {
       "description": "[CVPR 2026] CARI4D: Category Agnostic 4D Reconstruction of Human-Object Interaction",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:29+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "8d1244555dc005c1b882bfd11948a81a164178a3",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/CARI4D/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3967,7 +4108,14 @@
     {
       "description": "PyTorch implementation of the PoseCNN framework",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:33+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE.md",
+        "sha": "f42dd74009f52ddcdfbde21c8995e31dbc7a3941",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/PoseCNN-PyTorch/blob/main/LICENSE.md"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -3984,7 +4132,14 @@
     {
       "description": "Self-supervised Single-view 3D Reconstruction",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:36+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "bb2fee538373768d1b389964892990cfbeb5da51",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/UMR/blob/master/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -4001,7 +4156,9 @@
     {
       "description": "Running object detection on a webcam feed using TensorRT on NVIDIA GPUs in Python.",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "404 does not establish the absence of a licence in other files or subdirectories",
+        "checked_at": "2026-12-06T16:41:39+00:00",
+        "status": "standard-licence-endpoint-not-found"
       },
       "fork_exists": false,
       "metadata_license_name": "",
@@ -4018,7 +4175,14 @@
     {
       "description": "Minimal HW-based demo of GPUDirect RDMA on NVIDIA Jetson AGX Xavier running L4T",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:43+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE.txt",
+        "sha": "bcf5ede696f8b966f1b71ba214aeb0b0f98d512a",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA/jetson-rdma-picoevb/blob/master/LICENSE.txt"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -4035,7 +4199,14 @@
     {
       "description": "YOLOv5 on Orin DLA",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:46+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE.md",
+        "sha": "5e1dcf1cacf8f3a017b9fca850f2e6aac6158285",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA-AI-IOT/cuDLA-samples/blob/main/LICENSE.md"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -4052,7 +4223,14 @@
     {
       "description": "Polyglot CUDA integration for the GraalVM",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:49+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "e7da21dd264958f2cbd86f8ab95bbb20e889fe4a",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA/grcuda/blob/master/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -4069,7 +4247,14 @@
     {
       "description": "",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:53+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "70104ae5bfb1b16f97d216a0909d76d47ba40a47",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/traffic-behavior-simulation/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -4086,7 +4271,14 @@
     {
       "description": "LatentFusion: End-to-End Differentiable Reconstruction and Rendering for Unseen Object Pose Estimation",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:41:56+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "2b6a93569cd66a7f5b0f9775c6d701fed8f2a9ad",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVlabs/latentfusion/blob/master/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -4103,7 +4295,14 @@
     {
       "description": "GitHub repo for Jetson AI Lab",
       "evidence": {
-        "status": "not-yet-inspected"
+        "caution": "Metadata and a discovered licence file are evidence, not an independent legal approval",
+        "checked_at": "2026-12-06T16:42:00+00:00",
+        "detected_name": "Other",
+        "detected_spdx": "NOASSERTION",
+        "path": "LICENSE",
+        "sha": "bf96b2f889c0eed4985d285f0337e23ceab70476",
+        "status": "standard-licence-evidence-found",
+        "url": "https://github.com/NVIDIA-AI-IOT/jetson-ai-lab/blob/main/LICENSE"
       },
       "fork_exists": false,
       "metadata_license_name": "Other",
@@ -4112,8 +4311,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-12-04T18:41:41Z",
       "shards_use": "",
-      "stars": 219,
-      "updated_at": "2026-12-03T09:50:03Z",
+      "stars": 220,
+      "updated_at": "2026-12-05T20:13:42Z",
       "upstream": "NVIDIA-AI-IOT/jetson-ai-lab",
       "url": "https://github.com/NVIDIA-AI-IOT/jetson-ai-lab"
     },
@@ -4688,10 +4887,10 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "Unranked",
-      "pushed_at": "2026-12-05T16:25:05Z",
+      "pushed_at": "2026-12-06T00:25:28Z",
       "shards_use": "",
-      "stars": 154,
-      "updated_at": "2026-12-04T06:55:16Z",
+      "stars": 155,
+      "updated_at": "2026-12-06T04:14:49Z",
       "upstream": "ai-dynamo/aisim",
       "url": "https://github.com/ai-dynamo/aisim"
     },
@@ -4815,6 +5014,23 @@
       "url": "https://github.com/NVlabs/CTG"
     },
     {
+      "description": "A toolchain for generating high-performance, GPU-accelerated 5G/6G pipelines from Python and a modular, real-time runtime for executing the pipelines on NVIDIA Aerial\u2122 RAN Computer platforms.",
+      "evidence": {
+        "status": "not-yet-inspected"
+      },
+      "fork_exists": false,
+      "metadata_license_name": "Other",
+      "metadata_spdx": "NOASSERTION",
+      "metadata_status": "no-recognised-spdx-in-repository-metadata",
+      "priority": "Unranked",
+      "pushed_at": "2025-12-10T05:55:44Z",
+      "shards_use": "",
+      "stars": 147,
+      "updated_at": "2026-12-06T16:18:47Z",
+      "upstream": "NVIDIA/aerial-framework",
+      "url": "https://github.com/NVIDIA/aerial-framework"
+    },
+    {
       "description": "cuTAMP: Differentiable GPU-Parallelized Task and Motion Planning",
       "evidence": {
         "status": "not-yet-inspected"
@@ -4864,23 +5080,6 @@
       "updated_at": "2026-05-29T09:31:02Z",
       "upstream": "NVIDIA-AI-IOT/clip-distillation",
       "url": "https://github.com/NVIDIA-AI-IOT/clip-distillation"
-    },
-    {
-      "description": "A toolchain for generating high-performance, GPU-accelerated 5G/6G pipelines from Python and a modular, real-time runtime for executing the pipelines on NVIDIA Aerial\u2122 RAN Computer platforms.",
-      "evidence": {
-        "status": "not-yet-inspected"
-      },
-      "fork_exists": false,
-      "metadata_license_name": "Other",
-      "metadata_spdx": "NOASSERTION",
-      "metadata_status": "no-recognised-spdx-in-repository-metadata",
-      "priority": "Unranked",
-      "pushed_at": "2025-12-10T05:55:44Z",
-      "shards_use": "",
-      "stars": 140,
-      "updated_at": "2026-12-03T13:49:03Z",
-      "upstream": "NVIDIA/aerial-framework",
-      "url": "https://github.com/NVIDIA/aerial-framework"
     },
     {
       "description": "Elucidated Text-To-Audio (ETTA) is a SOTA text-to-audio model with a holistic understanding of the design space and trained with synthetic captions.",
@@ -5096,7 +5295,7 @@
       "metadata_spdx": "unknown",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "Unranked",
-      "pushed_at": "2026-12-05T01:01:25Z",
+      "pushed_at": "2026-12-06T13:04:28Z",
       "shards_use": "",
       "stars": 121,
       "updated_at": "2026-12-04T15:24:48Z",
@@ -5206,6 +5405,23 @@
       "url": "https://github.com/NVIDIA-AI-IOT/whisper_trt"
     },
     {
+      "description": "Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank.",
+      "evidence": {
+        "status": "not-yet-inspected"
+      },
+      "fork_exists": false,
+      "metadata_license_name": "Other",
+      "metadata_spdx": "NOASSERTION",
+      "metadata_status": "no-recognised-spdx-in-repository-metadata",
+      "priority": "Unranked",
+      "pushed_at": "2026-12-05T09:56:23Z",
+      "shards_use": "",
+      "stars": 114,
+      "updated_at": "2026-12-06T08:09:46Z",
+      "upstream": "NVIDIA/AutoFA",
+      "url": "https://github.com/NVIDIA/AutoFA"
+    },
+    {
       "description": "",
       "evidence": {
         "status": "not-yet-inspected"
@@ -5238,23 +5454,6 @@
       "updated_at": "2026-12-03T08:23:37Z",
       "upstream": "NVlabs/RED-diff",
       "url": "https://github.com/NVlabs/RED-diff"
-    },
-    {
-      "description": "Research preview: Diagnose known failure modes and uncover emerging ones in agent traces, building a reusable knowledge bank.",
-      "evidence": {
-        "status": "not-yet-inspected"
-      },
-      "fork_exists": false,
-      "metadata_license_name": "Other",
-      "metadata_spdx": "NOASSERTION",
-      "metadata_status": "no-recognised-spdx-in-repository-metadata",
-      "priority": "Unranked",
-      "pushed_at": "2026-12-05T09:56:23Z",
-      "shards_use": "",
-      "stars": 113,
-      "updated_at": "2026-12-04T20:50:08Z",
-      "upstream": "NVIDIA/AutoFA",
-      "url": "https://github.com/NVIDIA/AutoFA"
     },
     {
       "description": "",
@@ -5455,8 +5654,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-10-30T17:06:10Z",
       "shards_use": "",
-      "stars": 100,
-      "updated_at": "2026-12-02T02:42:36Z",
+      "stars": 101,
+      "updated_at": "2026-12-06T16:36:57Z",
       "upstream": "NVIDIA/cosmos-data-factory",
       "url": "https://github.com/NVIDIA/cosmos-data-factory"
     },
@@ -5521,7 +5720,7 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "Unranked",
-      "pushed_at": "2026-12-05T06:38:45Z",
+      "pushed_at": "2026-12-06T02:35:05Z",
       "shards_use": "",
       "stars": 97,
       "updated_at": "2026-11-28T09:59:21Z",
@@ -5932,7 +6131,7 @@
       "pushed_at": "2026-12-04T22:04:30Z",
       "shards_use": "",
       "stars": 85,
-      "updated_at": "2026-12-04T03:38:29Z",
+      "updated_at": "2026-12-06T14:36:18Z",
       "upstream": "NVIDIA/nccl-extensions",
       "url": "https://github.com/NVIDIA/nccl-extensions"
     },
@@ -7008,6 +7207,23 @@
       "url": "https://github.com/NVlabs/DRAIL"
     },
     {
+      "description": "",
+      "evidence": {
+        "status": "not-yet-inspected"
+      },
+      "fork_exists": false,
+      "metadata_license_name": "Other",
+      "metadata_spdx": "NOASSERTION",
+      "metadata_status": "no-recognised-spdx-in-repository-metadata",
+      "priority": "Unranked",
+      "pushed_at": "2024-01-05T08:18:47Z",
+      "shards_use": "",
+      "stars": 56,
+      "updated_at": "2026-12-06T02:39:45Z",
+      "upstream": "NVlabs/industrealkit",
+      "url": "https://github.com/NVlabs/industrealkit"
+    },
+    {
       "description": "[ICML 2025] RocketKV: Accelerating Long-Context LLM Inference via Two-Stage KV Cache Compression",
       "evidence": {
         "status": "not-yet-inspected"
@@ -7040,23 +7256,6 @@
       "updated_at": "2026-11-22T00:29:06Z",
       "upstream": "NVIDIA-AI-IOT/jetson-trashformers",
       "url": "https://github.com/NVIDIA-AI-IOT/jetson-trashformers"
-    },
-    {
-      "description": "",
-      "evidence": {
-        "status": "not-yet-inspected"
-      },
-      "fork_exists": false,
-      "metadata_license_name": "Other",
-      "metadata_spdx": "NOASSERTION",
-      "metadata_status": "no-recognised-spdx-in-repository-metadata",
-      "priority": "Unranked",
-      "pushed_at": "2024-01-05T08:18:47Z",
-      "shards_use": "",
-      "stars": 55,
-      "updated_at": "2026-12-01T03:45:34Z",
-      "upstream": "NVlabs/industrealkit",
-      "url": "https://github.com/NVlabs/industrealkit"
     },
     {
       "description": "Using GNN and DQN to find a baetter branching heuristic for a CDCL Solver",
@@ -7552,6 +7751,23 @@
       "url": "https://github.com/NVlabs/High-res-disentanglement-datasets"
     },
     {
+      "description": "",
+      "evidence": {
+        "status": "not-yet-inspected"
+      },
+      "fork_exists": false,
+      "metadata_license_name": "",
+      "metadata_spdx": "unknown",
+      "metadata_status": "no-recognised-spdx-in-repository-metadata",
+      "priority": "Unranked",
+      "pushed_at": "2026-12-03T06:17:46Z",
+      "shards_use": "",
+      "stars": 45,
+      "updated_at": "2026-12-06T00:08:57Z",
+      "upstream": "NVlabs/REINFORCE-Zero",
+      "url": "https://github.com/NVlabs/REINFORCE-Zero"
+    },
+    {
       "description": "Matlab code implementation the modified Non Local Means and Bilateral filters, as described in I. Frosio, J. Kautz, Statistical Nearest Neighbors for Image Denoising, IEEE Trans. Image Processing, 2018. The repository also includes the Matlab code to replicate the results of the toy problem described in the paper.",
       "evidence": {
         "status": "not-yet-inspected"
@@ -7635,23 +7851,6 @@
       "updated_at": "2026-04-12T05:15:14Z",
       "upstream": "NVIDIA-AI-IOT/scene-text-recognition",
       "url": "https://github.com/NVIDIA-AI-IOT/scene-text-recognition"
-    },
-    {
-      "description": "",
-      "evidence": {
-        "status": "not-yet-inspected"
-      },
-      "fork_exists": false,
-      "metadata_license_name": "",
-      "metadata_spdx": "unknown",
-      "metadata_status": "no-recognised-spdx-in-repository-metadata",
-      "priority": "Unranked",
-      "pushed_at": "2026-12-03T06:17:46Z",
-      "shards_use": "",
-      "stars": 44,
-      "updated_at": "2026-12-05T10:07:35Z",
-      "upstream": "NVlabs/REINFORCE-Zero",
-      "url": "https://github.com/NVlabs/REINFORCE-Zero"
     },
     {
       "description": "[CVPR 2026 (Highlight)] 4D-RGPT: Toward Region-level 4D Understanding via Perceptual Distillation",
@@ -7852,8 +8051,8 @@
       "priority": "Unranked",
       "pushed_at": "2026-12-01T14:05:29Z",
       "shards_use": "",
-      "stars": 38,
-      "updated_at": "2026-12-04T19:51:10Z",
+      "stars": 39,
+      "updated_at": "2026-12-06T12:32:49Z",
       "upstream": "NVIDIA/product-security",
       "url": "https://github.com/NVIDIA/product-security"
     },
@@ -7926,6 +8125,23 @@
       "url": "https://github.com/NVlabs/RLCC"
     },
     {
+      "description": "",
+      "evidence": {
+        "status": "not-yet-inspected"
+      },
+      "fork_exists": false,
+      "metadata_license_name": "Other",
+      "metadata_spdx": "NOASSERTION",
+      "metadata_status": "no-recognised-spdx-in-repository-metadata",
+      "priority": "Unranked",
+      "pushed_at": "2026-08-08T01:42:20Z",
+      "shards_use": "",
+      "stars": 36,
+      "updated_at": "2026-12-06T15:06:46Z",
+      "upstream": "NVlabs/RoboVoLo",
+      "url": "https://github.com/NVlabs/RoboVoLo"
+    },
+    {
       "description": "deepstream_tools will serve as a parent repo to hold various tools to be released for DeepStream SDK. ",
       "evidence": {
         "status": "not-yet-inspected"
@@ -7975,23 +8191,6 @@
       "updated_at": "2025-12-21T10:00:26Z",
       "upstream": "NVlabs/ParallelInversion",
       "url": "https://github.com/NVlabs/ParallelInversion"
-    },
-    {
-      "description": "",
-      "evidence": {
-        "status": "not-yet-inspected"
-      },
-      "fork_exists": false,
-      "metadata_license_name": "Other",
-      "metadata_spdx": "NOASSERTION",
-      "metadata_status": "no-recognised-spdx-in-repository-metadata",
-      "priority": "Unranked",
-      "pushed_at": "2026-08-08T01:42:20Z",
-      "shards_use": "",
-      "stars": 35,
-      "updated_at": "2026-10-26T14:50:02Z",
-      "upstream": "NVlabs/RoboVoLo",
-      "url": "https://github.com/NVlabs/RoboVoLo"
     },
     {
       "description": "Swift frameworks for building client applications that connect to CloudXR servers. These frameworks offer the base connection, streaming and communication systems needed to create a connection.",
@@ -8309,7 +8508,7 @@
       "metadata_spdx": "NOASSERTION",
       "metadata_status": "no-recognised-spdx-in-repository-metadata",
       "priority": "Unranked",
-      "pushed_at": "2026-12-05T10:07:00Z",
+      "pushed_at": "2026-12-06T10:06:58Z",
       "shards_use": "",
       "stars": 29,
       "updated_at": "2026-09-09T00:58:30Z",
@@ -9235,6 +9434,23 @@
       "url": "https://github.com/NVIDIA/grace-cpu-benchmarking-guide"
     },
     {
+      "description": "GPU-accelerated conflict-based planning for multi-arm manipulation.",
+      "evidence": {
+        "status": "not-yet-inspected"
+      },
+      "fork_exists": false,
+      "metadata_license_name": "Other",
+      "metadata_spdx": "NOASSERTION",
+      "metadata_status": "no-recognised-spdx-in-repository-metadata",
+      "priority": "Unranked",
+      "pushed_at": "2026-11-26T05:45:37Z",
+      "shards_use": "",
+      "stars": 19,
+      "updated_at": "2026-12-05T19:04:59Z",
+      "upstream": "NVlabs/cuarms",
+      "url": "https://github.com/NVlabs/cuarms"
+    },
+    {
       "description": "",
       "evidence": {
         "status": "not-yet-inspected"
@@ -9335,23 +9551,6 @@
       "updated_at": "2024-07-01T08:20:07Z",
       "upstream": "NVlabs/AL-SSL",
       "url": "https://github.com/NVlabs/AL-SSL"
-    },
-    {
-      "description": "GPU-accelerated conflict-based planning for multi-arm manipulation.",
-      "evidence": {
-        "status": "not-yet-inspected"
-      },
-      "fork_exists": false,
-      "metadata_license_name": "Other",
-      "metadata_spdx": "NOASSERTION",
-      "metadata_status": "no-recognised-spdx-in-repository-metadata",
-      "priority": "Unranked",
-      "pushed_at": "2026-11-26T05:45:37Z",
-      "shards_use": "",
-      "stars": 18,
-      "updated_at": "2026-12-04T21:03:20Z",
-      "upstream": "NVlabs/cuarms",
-      "url": "https://github.com/NVlabs/cuarms"
     },
     {
       "description": "",
@@ -12383,11 +12582,11 @@
   "candidates_count": 670,
   "disclaimer": "Read-only evidence inventory, NOT legal advice or permission to fork.",
   "evidence_statuses": {
-    "not-yet-inspected": 518,
-    "standard-licence-endpoint-not-found": 15,
-    "standard-licence-evidence-found": 137
+    "not-yet-inspected": 486,
+    "standard-licence-endpoint-not-found": 20,
+    "standard-licence-evidence-found": 164
   },
-  "generated_at": "2026-12-05T16:42:43+00:00",
+  "generated_at": "2026-12-06T16:42:03+00:00",
   "metadata_statuses": {
     "no-recognised-spdx-in-repository-metadata": 665,
     "non-allowlisted-spdx-requires-review": 5
@@ -12464,6 +12663,10 @@
     },
     {
       "spdx": "Apache-2.0",
+      "upstream": "NVIDIA-Omniverse/ovperf"
+    },
+    {
+      "spdx": "Apache-2.0",
       "upstream": "NVlabs/Flora"
     },
     {
@@ -12499,7 +12702,7 @@
     "ai-dynamo",
     "NVlabs"
   ],
-  "sources_discovered": 1535,
+  "sources_discovered": 1536,
   "target": "Shards-inc",
   "verified_upstream_parents": 853
 }
