@@ -210,7 +210,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:50:04Z",
       "upstream": "NVIDIA/TensorRT-LLM",
-      "upstream_head": "5d0bb30d8dc9dc3831cc654052506bfd4b1cdddc",
+      "upstream_head": "f6fe7abaca39a462cd4e7715593d87d6ba08ec34",
       "upstream_url": "https://github.com/NVIDIA/TensorRT-LLM"
     },
     {
@@ -270,7 +270,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:10Z",
       "upstream": "NVIDIA/nvidia-container-toolkit",
-      "upstream_head": "a66734b52cc52ea9fd8450ab941c1aced1114218",
+      "upstream_head": "b03454968902153b8f0a23d8066f1eaf29b65eb8",
       "upstream_url": "https://github.com/NVIDIA/nvidia-container-toolkit"
     },
     {
@@ -330,7 +330,7 @@
       "stars": 2,
       "updated_at": "2026-11-23T21:51:44Z",
       "upstream": "NVIDIA-NeMo/Curator",
-      "upstream_head": "b0df9b686abe06222a7fa6401e7489f149b0aaa9",
+      "upstream_head": "3dbe029b0dc08ce43cd3a72ed0780dc8af9f3226",
       "upstream_url": "https://github.com/NVIDIA-NeMo/Curator"
     },
     {
@@ -350,7 +350,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T19:00:35Z",
       "upstream": "NVIDIA-NeMo/Evaluator",
-      "upstream_head": "fe8283d4fdf0b87ace13102ddc79e7d3e99f27a6",
+      "upstream_head": "8b08522e3e5279e7822ee0143c6eee8caf993ea4",
       "upstream_url": "https://github.com/NVIDIA-NeMo/Evaluator"
     },
     {
@@ -470,7 +470,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:52:36Z",
       "upstream": "NVIDIA/Megatron-LM",
-      "upstream_head": "888f7977cda6f23ae7bd71692028350fca6fd958",
+      "upstream_head": "fd8330e0e8fc89c12a6796a83a496e8ab39bc615",
       "upstream_url": "https://github.com/NVIDIA/Megatron-LM"
     },
     {
@@ -490,7 +490,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:52:35Z",
       "upstream": "NVIDIA/Model-Optimizer",
-      "upstream_head": "9af94138608005ac58c46016874d43ccda1e509e",
+      "upstream_head": "66422a195996351edbe8a1fdbe63353338b241b2",
       "upstream_url": "https://github.com/NVIDIA/Model-Optimizer"
     },
     {
@@ -530,7 +530,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:58:44Z",
       "upstream": "NVIDIA/cosmos",
-      "upstream_head": "9d14ad243514575943556c4f68ed511d575e4415",
+      "upstream_head": "c4f286e69aa365eb5f6c6acf1d08097b063b61ac",
       "upstream_url": "https://github.com/NVIDIA/cosmos"
     },
     {
@@ -690,7 +690,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:51Z",
       "upstream": "NVIDIA-NeMo/Automodel",
-      "upstream_head": "ce0ec0015241f2f668f26ae6d580c301f7c77073",
+      "upstream_head": "6a283d5ad02476a6601ebeb20a8ef686726fddd6",
       "upstream_url": "https://github.com/NVIDIA-NeMo/Automodel"
     },
     {
@@ -1070,7 +1070,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:45Z",
       "upstream": "NVIDIA/hyperflare-inference",
-      "upstream_head": "b38e7c7a346d2f538f7977922294ec71a06c4b5c",
+      "upstream_head": "2b4676dafdd9d8b50c1fecf5287e5089c901dc6d",
       "upstream_url": "https://github.com/NVIDIA/hyperflare-inference"
     },
     {
@@ -2450,7 +2450,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:37Z",
       "upstream": "NVIDIA/aicr",
-      "upstream_head": "40bfeef8547bf671b215d651aefbea64cf48a1b5",
+      "upstream_head": "ebc3d0e96e8c40781962df6bc5200cf29cdc9642",
       "upstream_url": "https://github.com/NVIDIA/aicr"
     },
     {
@@ -2685,12 +2685,12 @@
       "monitoring": false,
       "priority": "Archive",
       "pushed_at": "2026-11-15T01:46:27Z",
-      "same_head": true,
+      "same_head": false,
       "shards_use": "",
       "stars": 3,
       "updated_at": "2026-12-03T18:53:39Z",
       "upstream": "NVIDIA/cuBQL",
-      "upstream_head": "6bd4a51104f1833a1cf2fd9c3603cdc7ed3e78da",
+      "upstream_head": "019906131d06e8eaa64d0c80da21e8561fd7de6a",
       "upstream_url": "https://github.com/NVIDIA/cuBQL"
     },
     {
@@ -2790,7 +2790,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:31Z",
       "upstream": "NVIDIA/cuda-python",
-      "upstream_head": "91383b4d81e7a8b71a82b830bc28003e420a38fa",
+      "upstream_head": "77931b304f9655dd0c511f75a2d5948bd97e695c",
       "upstream_url": "https://github.com/NVIDIA/cuda-python"
     },
     {
@@ -2870,7 +2870,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:57:38Z",
       "upstream": "NVIDIA/CUDALibrarySamples",
-      "upstream_head": "817f70d0154da75ac66e4721de8050782a2f855e",
+      "upstream_head": "4fc267c8ac56e492a52af2c57eb6523864d61da6",
       "upstream_url": "https://github.com/NVIDIA/CUDALibrarySamples"
     },
     {
@@ -2910,7 +2910,7 @@
       "stars": 2,
       "updated_at": "2026-12-03T18:49:13Z",
       "upstream": "NVIDIA/cudaq-pulse",
-      "upstream_head": "47a8f0da073a3f09b6a58e8c4487aeb79a62c30b",
+      "upstream_head": "06b15764d16ce8fdde2293e0bae8a73688a663eb",
       "upstream_url": "https://github.com/NVIDIA/cudaq-pulse"
     },
     {
@@ -3350,7 +3350,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:13Z",
       "upstream": "NVIDIA/go-nvlib",
-      "upstream_head": "a2a93bd1548ed01e9fa83c9f5b65f82b8efff18b",
+      "upstream_head": "316500fcb85df40a2eaf9221fa06e15359c0fe11",
       "upstream_url": "https://github.com/NVIDIA/go-nvlib"
     },
     {
@@ -3710,7 +3710,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:34Z",
       "upstream": "NVIDIA/k8s-test-infra",
-      "upstream_head": "f1acb7de3b4325d0bfa267f8c916ccfdb74f3c43",
+      "upstream_head": "ba5339fdc40f579c4e5e8117bce0291c7d57fe54",
       "upstream_url": "https://github.com/NVIDIA/k8s-test-infra"
     },
     {
@@ -3750,7 +3750,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:32Z",
       "upstream": "NVIDIA/knavigator",
-      "upstream_head": "343101aaabed1e17af55c70a067402b491596ce2",
+      "upstream_head": "c08283cf0da8dffc0c59f67a8ef96245e38e973f",
       "upstream_url": "https://github.com/NVIDIA/knavigator"
     },
     {
@@ -3830,7 +3830,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:59:14Z",
       "upstream": "NVIDIA/libnvidia-container",
-      "upstream_head": "55ccaa7471d6d3a1c25ccf19c150a5d0d6821924",
+      "upstream_head": "ae551ac1b6996c1449d88501ca12f7b1ab23769c",
       "upstream_url": "https://github.com/NVIDIA/libnvidia-container"
     },
     {
@@ -4390,7 +4390,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:42Z",
       "upstream": "NVIDIA/NVSentinel",
-      "upstream_head": "e3bf04879a109cd3671d2e66f9bc9172399fcba6",
+      "upstream_head": "399f5db329769447e93437ab2c9afd999ccd19d9",
       "upstream_url": "https://github.com/NVIDIA/NVSentinel"
     },
     {
@@ -4650,7 +4650,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:54Z",
       "upstream": "ai-dynamo/snapshot",
-      "upstream_head": "26a5ac0784f31634be68bf58f6331462fe563d7d",
+      "upstream_head": "30e6bef29270bb8da605944ba0668f944749d828",
       "upstream_url": "https://github.com/ai-dynamo/snapshot"
     },
     {
@@ -4990,7 +4990,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:52:45Z",
       "upstream": "NVIDIA/auto-ontology",
-      "upstream_head": "70706112b7b5fee7df449798a913c152c63307eb",
+      "upstream_head": "1ccef17a375d18c58a846badea900b92220e9ac6",
       "upstream_url": "https://github.com/NVIDIA/auto-ontology"
     },
     {
@@ -5350,7 +5350,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:50:02Z",
       "upstream": "NVIDIA-NeMo/Gym",
-      "upstream_head": "89936d0d7db7138437643dde0884986a27ae61d5",
+      "upstream_head": "cfb332152a9ab6f696bd650a7b444706009f30f4",
       "upstream_url": "https://github.com/NVIDIA-NeMo/Gym"
     },
     {
@@ -5390,7 +5390,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:21Z",
       "upstream": "NVIDIA/k8s-launch-kit",
-      "upstream_head": "b60157ea7ab54a2287a67d76a9ad789cfd70dc05",
+      "upstream_head": "3a1abdad29938ce070c8d7c5870ee9dac7d441a6",
       "upstream_url": "https://github.com/NVIDIA/k8s-launch-kit"
     },
     {
@@ -5430,7 +5430,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:15Z",
       "upstream": "NVIDIA-NeMo/labs-molt",
-      "upstream_head": "4fb77805c80ec8dd6df1f083936e48be97f4e02f",
+      "upstream_head": "4522a726fac16dd83847f2369410f882f73f3db5",
       "upstream_url": "https://github.com/NVIDIA-NeMo/labs-molt"
     },
     {
@@ -5450,7 +5450,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:59:23Z",
       "upstream": "NVIDIA-NeMo/labs-Voice-Agent",
-      "upstream_head": "efc87a5bebbe7c4078bed8f83cd0e567a3c830d9",
+      "upstream_head": "83a7a4c6be3b713694166d8d797d21b3541cf9b7",
       "upstream_url": "https://github.com/NVIDIA-NeMo/labs-Voice-Agent"
     },
     {
@@ -5550,7 +5550,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:36Z",
       "upstream": "NVIDIA-NeMo/nemo-helix",
-      "upstream_head": "5324cbaa2eff87eed2d10599bcff1434be9a8864",
+      "upstream_head": "7137c1609e1893ec835cfae4c75d9157eba13282",
       "upstream_url": "https://github.com/NVIDIA-NeMo/nemo-helix"
     },
     {
@@ -6750,7 +6750,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:58:51Z",
       "upstream": "NVIDIA-NeMo/Emerging-Optimizers",
-      "upstream_head": "52e92c7baa3e8742364a32b19439d617c206a43e",
+      "upstream_head": "9734753e4a28d50e504020dd2d55745514d853dd",
       "upstream_url": "https://github.com/NVIDIA-NeMo/Emerging-Optimizers"
     },
     {
@@ -6810,7 +6810,7 @@
       "stars": 2,
       "updated_at": "2026-12-03T18:49:53Z",
       "upstream": "NVIDIA-NeMo/FW-CI-templates",
-      "upstream_head": "e0424282d22c74be0fc33c2d909c03ddba70109d",
+      "upstream_head": "9c76d892010fafa6f35d36281a57ad00b1ee5e66",
       "upstream_url": "https://github.com/NVIDIA-NeMo/FW-CI-templates"
     },
     {
@@ -6990,7 +6990,7 @@
       "stars": 2,
       "updated_at": "2026-12-03T18:59:47Z",
       "upstream": "NVIDIA-NeMo/Lens",
-      "upstream_head": "dbafefb29b6f4bcc118779b693f67514b202a363",
+      "upstream_head": "750507aad9055188636443a4999967f3ab44f592",
       "upstream_url": "https://github.com/NVIDIA-NeMo/Lens"
     },
     {
@@ -7110,7 +7110,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:51Z",
       "upstream": "NVIDIA-NeMo/Megatron-Bridge",
-      "upstream_head": "2e5d458814049b7b4d9bbd20ec1ce5955d70dda8",
+      "upstream_head": "a9fec42bcb58e1e7f6784333fde99752b0f7b94b",
       "upstream_url": "https://github.com/NVIDIA-NeMo/Megatron-Bridge"
     },
     {
@@ -7370,7 +7370,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:52:38Z",
       "upstream": "NVIDIA-NeMo/RL",
-      "upstream_head": "e69650771ad989b549c690b1dd08d71e6b6ad026",
+      "upstream_head": "f40b8f711c07e30191bbb3caeda77dd87c3c6e76",
       "upstream_url": "https://github.com/NVIDIA-NeMo/RL"
     },
     {
@@ -7410,7 +7410,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:45Z",
       "upstream": "NVIDIA-NeMo/Run",
-      "upstream_head": "88dcb6cf4a4dec5717e450a5ccabac63818db35f",
+      "upstream_head": "88070a9469021daa85c15fd154aabd6e05a4f596",
       "upstream_url": "https://github.com/NVIDIA-NeMo/Run"
     },
     {
@@ -7490,7 +7490,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:04Z",
       "upstream": "NVIDIA-NeMo/Speech",
-      "upstream_head": "7a9b3ffd953fd47e2ed011c036776a2ea9556407",
+      "upstream_head": "34ab25ab6b8f204c93ca89a0517b5c14d40a6a42",
       "upstream_url": "https://github.com/NVIDIA-NeMo/Speech"
     },
     {
@@ -7830,7 +7830,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:55:11Z",
       "upstream": "NVIDIA/aistore",
-      "upstream_head": "3426662083c7290de9425b078055820c247e6bb2",
+      "upstream_head": "8d1b296a7fc9d30b5ddcdb13b0cdee92c8492979",
       "upstream_url": "https://github.com/NVIDIA/aistore"
     },
     {
@@ -8050,7 +8050,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:44Z",
       "upstream": "NVIDIA/cudf-spark-jni",
-      "upstream_head": "2ab77bb05e575824afb385802980f581711c60e4",
+      "upstream_head": "9474736a7b832248fe86a961d8e8c1f0f0410d43",
       "upstream_url": "https://github.com/NVIDIA/cudf-spark-jni"
     },
     {
@@ -10330,7 +10330,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:44Z",
       "upstream": "NVIDIA/cudnn-frontend",
-      "upstream_head": "95f0870e81f5ac5bf8e3d581b14b4b76dc28d856",
+      "upstream_head": "4ecc9d718122e97bcfd92f8e99b189cca6a7cb05",
       "upstream_url": "https://github.com/NVIDIA/cudnn-frontend"
     },
     {
@@ -10665,12 +10665,12 @@
       "monitoring": false,
       "priority": "Archive",
       "pushed_at": "2026-03-30T16:25:09Z",
-      "same_head": true,
+      "same_head": false,
       "shards_use": "",
       "stars": 3,
       "updated_at": "2026-12-03T19:08:46Z",
       "upstream": "NVIDIA/deepeeRT",
-      "upstream_head": "64d9ac6e2aebec82593836cf56c8539016d42cd6",
+      "upstream_head": "124d8df5294f57ae5744c5be8e62b71c585d4723",
       "upstream_url": "https://github.com/NVIDIA/deepeeRT"
     },
     {
@@ -12750,7 +12750,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:19Z",
       "upstream": "NVIDIA/nv-embedding-cache",
-      "upstream_head": "2e9b954249b63bb45f4db4033bf6fe6bce2d6cd3",
+      "upstream_head": "ef86d1e7f80215bd13ce4ab810818e36554b01fa",
       "upstream_url": "https://github.com/NVIDIA/nv-embedding-cache"
     },
     {
@@ -14390,7 +14390,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:49:43Z",
       "upstream": "NVIDIA/stdexec",
-      "upstream_head": "225947df8188fe48ebf04f5fd5084cf4bf76f7df",
+      "upstream_head": "69ea49a4899cec97e60096859cfae867897d0625",
       "upstream_url": "https://github.com/NVIDIA/stdexec"
     },
     {
@@ -15550,7 +15550,7 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:26Z",
       "upstream": "NVlabs/curobo",
-      "upstream_head": "8cc4de4641ec3d670a3a2035780f9af75f0cb233",
+      "upstream_head": "9778f1ba2bd573b115a64f320ed3c85dff2564e7",
       "upstream_url": "https://github.com/NVlabs/curobo"
     },
     {
@@ -16930,11 +16930,11 @@
       "stars": 3,
       "updated_at": "2026-12-03T18:53:24Z",
       "upstream": "NVIDIA/warp",
-      "upstream_head": "b23ce6a75ef9bd67f3aa95f1c259fbcc3e3ccfd8",
+      "upstream_head": "42409b995014ced66f5a7427c20786335638d599",
       "upstream_url": "https://github.com/NVIDIA/warp"
     }
   ],
-  "generated_at": "2026-12-12T22:02:04+00:00",
+  "generated_at": "2026-12-13T21:26:07+00:00",
   "monitored_count": 21,
   "priority_count": 29,
   "schema_version": 1,
