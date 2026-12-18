@@ -2,8 +2,8 @@
 
 **Read-only**: no project is automatically forked, cloned, executed, merged or re-licensed.
 
-Last scan: 2026-12-16T03:17:39+00:00  
-Source repositories discovered: 1552  
+Last scan: 2026-12-18T14:32:44+00:00  
+Source repositories discovered: 1538  
 Current candidates requiring review: 676  
 Verified distinct fork parents under Shards-inc: 853
 
@@ -23,9 +23,9 @@ Verified distinct fork parents under Shards-inc: 853
 
 ## Standard GitHub licence-file endpoint evidence
 
-- not-yet-inspected: 429
-- standard-licence-endpoint-not-found: 34
-- standard-licence-evidence-found: 213
+- not-yet-inspected: 415
+- standard-licence-endpoint-not-found: 35
+- standard-licence-evidence-found: 226
 
 ## Curated high-priority review candidates
 
