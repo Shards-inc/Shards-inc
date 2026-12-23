@@ -24,7 +24,7 @@ Shards also accepts **small, fixed-scope technical service enquiries**. A free w
 | AI agent / MCP integration preflight (read-only) | £79 |
 | Custom workflow or API automation | Quoted after discovery |
 
-**[View services and request a free assessment](https://project32432.websitepublisher.ai/)**
+**[View services and request a free assessment](https://services.shardsinc.co.uk/)**
 
 **[Verified enquiry-capture case study](portfolio/verified-business-enquiry-capture.md)** — platform-side test evidence, limitations and concrete scope (not a claim of completed customer sales).
 
