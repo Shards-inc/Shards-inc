@@ -1,6 +1,6 @@
 # (Shards-inc / Shards-labs / Shards-foundation)
 "https://github.com/Shards-foundation"
-"https://linktr.ee/shardslab"
+"https://linktr.ee/shardslabs"
 "https://shardsinc.co.uk"
 
 <p align="center">
