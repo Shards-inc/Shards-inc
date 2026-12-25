@@ -2,7 +2,7 @@
 
 Generated from verified GitHub fork-parent relationships.
 
-Last scan: 2026-12-19T11:58:59+00:00  
+Last scan: 2026-12-25T13:40:30+00:00  
 NVIDIA-related forks: 846  
 Curated integration candidates: 29  
 Monitored forks: 21
@@ -62,5 +62,5 @@ Monitored forks: 21
 
 ## Monitoring
 
-New upstream SHA changes: 19.
+New upstream SHA changes: 13.
 No source code is merged automatically. SHA changes are review signals, not merge instructions.
