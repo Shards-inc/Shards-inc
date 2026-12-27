@@ -1,6 +1,6 @@
 {
   "heads": {
-    "ai-dynamo/dynamo": "36ea842440fa126a0d7c46f96da55f7a8b78d56f",
+    "ai-dynamo/dynamo": "d904f5439aa9f7607710e1a4eda6577629945376",
     "ai-dynamo/nixl": "8e8ecbffa4b2238e07e8e3c4cd7aa714b7431691",
     "nvidia-nemo/agent-hardener": "259df1a1c7b8cd2803550e8eafa46f5ceb89f9b7",
     "nvidia-nemo/curator": "267df4196076dd429bf11679b7003722732459ac",
@@ -15,11 +15,11 @@
     "nvidia/nemo-retriever": "3f8f21bf084d5fdc3564224a94812c13f14c5cdf",
     "nvidia/nemoclaw": "a6e59ea93a6e7fda0641fa7e83abe106f5721b19",
     "nvidia/nvidia-container-toolkit": "ff29e97a55e63ee3a8ac2775ef43ad0e7147f90b",
-    "nvidia/openshell": "f43e07019faaf3c22d90b8bc7719358c64be8669",
+    "nvidia/openshell": "36f79396a74589c0a97eb562542cc0c44261d287",
     "nvidia/openshell-research": "f3b362da7c69a21ae68eb6c685eb6ebb8f2cee51",
     "nvidia/personal-ai-router": "a72d44b6b52c5a692f69f26fcdb246d498240913",
     "nvidia/skillspector": "c41a67a6e4a1832d0af964e4880f3f930863f602",
-    "nvidia/tensorrt-llm": "aa6af50482e9d37475ce7346fbaa74d6e6deb3a3",
+    "nvidia/tensorrt-llm": "dd6025c101a451707f95c70f4a6054cf6ff01b64",
     "nvidia/workbench-example-agentic-rag": "39e7427c0f6e6e9c76c8f0d3c27ebaca1e30244e",
     "triton-inference-server/python_backend": "28ac0daf961165b46d7d5f2a0155386292c15580",
     "triton-inference-server/server": "96069df7d0bb155233858923ec20de1ec9d29bf8",
